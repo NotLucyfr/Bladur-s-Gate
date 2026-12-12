@@ -1,0 +1,33 @@
+{
+  "creativetab.bladursgate.villagesregister_items": "Bladur's Gate",
+  
+  "item.bladursgate.villages_register": "Registro del pueblo",
+
+  "item.bladursgate.common_writings": "Escrituras Cómunes",
+  "item.bladursgate.elvish_writings": "Escrituras Élfico",
+  "item.bladursgate.dwarvish_writings": "Escrituras Enanas",
+  "item.bladursgate.draconian_writings": "Escrituras Draconianas",
+  "item.bladursgate.aquan_writings": "Escrituras Acuanas",
+
+  "item.bladursgate.gold_coin": "Moneda de oro",
+  "item.bladursgate.silver_coin": "Moneda de plata",
+
+  "item.bladursgate.steel_ingot": "Lingote de acero",
+  "item.bladursgate.raw_steel": "Acero en bruto",
+  "item.bladursgate.steel_clump": "Pegote de acero",
+
+  "item.bladursgate.mythril_ingot": "Lingote de mythrilo",
+  "item.bladursgate.raw_mythril": "Mythrilo en bruto",
+  "item.bladursgate.mythril_clump": "Pegote de mythrilo",
+
+  "item.bladursgate.empty_soul_bottle": "Botella de alma vacía",
+  "item.bladursgate.soul_bottle": "Botella de alma",
+  "item.bladursgate.coin_bag": "Pegote de mythrilo",
+
+  "block.bladursgate.steel_ore": "Mena de acero",
+  "block.bladursgate.deepslate_steel_ore": "Mena de acero de pizarra profunda",
+  "block.bladursgate.steel_block": "Bloque de acero",
+
+  "block.bladursgate.deepslate_mythril_ore": "Mena de mythrilo de pizarra profunda",
+  "block.bladursgate.mythril_block": "Bloque de mythrilo"
+}
